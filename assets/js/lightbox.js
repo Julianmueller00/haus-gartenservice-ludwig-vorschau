@@ -1,6 +1,8 @@
 // Einfache, barrierearme Galerie-Lightbox (keine Library).
 document.addEventListener("includes:loaded", initLightbox);
 if (document.readyState !== "loading") initLightbox();
+// Für die Auto-Galerie (V2): erneut aufrufbar, sobald Kacheln nachgeladen wurden.
+window.initLightbox = initLightbox;
 
 let lbReady = false;
 function initLightbox() {
